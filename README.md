@@ -6,6 +6,24 @@ Built by **ShadowTaser** · Telegram: [@ShadowTaser](https://t.me/ShadowTaser)
 
 > **Important safety notice:** Flashing firmware can damage or brick your phone. Only use this app on a device you own and can recover. Choosing the wrong model, region, or firmware version can cause data loss, boot loops, or a device that no longer starts. Proceed at your own risk.
 
+## HonorSuite Proxy screenshots
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/main-window-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/main-window-light.png">
+  <img alt="HonorSuite Proxy main window showing device details, firmware targets, and package sources" src="docs/screenshots/main-window-light.png">
+</picture>
+
+*Main window — device details, found firmware targets, and package sources.*
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/advance-find-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/advance-find-light.png">
+  <img alt="Advance Find catalog browser in HonorSuite Proxy" src="docs/screenshots/advance-find-light.png">
+</picture>
+
+*Advance Find — search and review firmware catalog targets before using one.*
+
 ## HonorSuite Proxy features
 
 - Simple guided workflow for selecting firmware and starting a session.
